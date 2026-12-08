@@ -1,0 +1,236 @@
+
+ body {
+    background-image: url('back.jpg'); 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+  }
+    .navbar {
+        box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 1rem 2rem;
+      background: #222;
+    }
+
+    .title {
+      color: rgb(255, 255, 255);
+      font-size: 3rem;
+      font-weight: bold;
+      text-decoration: none;
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 1.5rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      color:  rgb(255, 255, 255);
+      text-decoration: none;
+      font-size: 1rem;
+    }
+
+    .nav-links a:hover,
+    .nav-links a:focus {
+      color:  rgb(103, 243, 131);
+    }
+
+    @media (max-width: 600px) {
+      .navbar {
+        flex-direction: column;
+        gap: 1rem;
+      }
+
+      .nav-links {
+        flex-direction: column;
+        align-items: center;
+        gap: 0.75rem;
+      }
+    }
+
+ .center-box {
+  min-height: 300px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;;
+}
+
+.flex-container {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.box {
+  background-color:  rgb(103, 243, 131);
+  padding: 20px;
+  text-align: center;
+  width: 60%;
+  margin: auto;
+
+}
+.image-container {
+  width: 50%;
+}
+
+.image-container img {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.filter-image {
+    filter: grayscale(100%);
+    transition: filter 2s ease;
+      }
+      
+.filter-image:hover {
+    filter: grayscale(0%);
+      }
+
+.quote {
+        position: absolute;
+        right: 40px;
+        top: 50%;
+        padding-bottom: 20px;
+        font-family: garamond;
+        font-size: 20px;
+        color: rgb(127, 255, 206);
+
+      }
+      
+      .quote::after {
+        content: '"If you have discovered a truth, tell it first to a parrot! Every new truth needs an insistent repetition!" - Mehmet Murat Ildan';
+        font-size: 15px;
+        position: absolute;
+        right: 40px;
+        top: 50%;
+        font-family: sans-serif;
+        left: 0;
+        bottom: 10;
+        color: rgb(245, 230, 230);
+      }
+
+       @media (max-width: 1300px) {
+      .quote {
+        position: static;
+        gap: 20px;
+        color: rgb(1, 0, 0);
+
+      }
+      .quote::after {
+        position: static;
+        color: rgb(1, 0, 0);
+      }
+    }
+
+.video-card {
+  display: flex;
+  flex-direction: column;
+  padding: 20px;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  border-radius: 16px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(8px);
+  align-items: center;
+
+}
+video {
+  display: flex;
+  flex-direction: column;
+  width: 50%;
+  max-height: 450px;
+  object-fit: contain;
+  background: black;
+  border-radius: 10px;
+  justify-content: center;
+}
+    
+button {
+  display: block;
+  margin-top: 10px;
+  padding: 12px 24px;
+
+  border: none;
+  border-radius: 8px;
+  background-color: #013e0c;
+  color: white;
+
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+
+}
+
+.words span {
+  color: white;
+  display: inline-block;
+  animation: wordSpin 10s infinite alternate;
+  padding: 5px;
+  width: 30%;
+  background:  rgb(43, 110, 75);
+  margin: 10px;
+  text-shadow:
+    0 0 5px #00ffff,
+    0 0 10px #00ffff,
+    0 0 20px #00ffff;
+    
+        
+}
+@keyframes wordSpin {
+    0%, 30% { transform: translateX(0); }
+    35%, 65% { transform: translateX(10%); }
+}
+.bird{
+  position: absolute;
+  right: 40px;
+  top: 15%;
+
+}
+
+@media (max-width: 1100px) {
+      .bird {
+        position: static;
+        gap: 5px;
+        color: rgb(1, 0, 0);
+        display: inline;
+      }
+    }
+
+    table {
+      width: 50%;
+      border-color: #000000;
+    }
+    th, td {
+      border: 1px solid #4e054e;
+      padding: 2px;
+      text-align: center;
+    }
+    
+    th {
+      background-color: #4965f1;
+    }
+
+    tr {
+        background-color: #93eac3;
+        text-align: center;
+    }
+    
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 1px;
+    }
+    
+    label {
+      font-weight: 900;
+    }
+    
